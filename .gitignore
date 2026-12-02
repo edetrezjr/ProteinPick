@@ -1,0 +1,8 @@
+build/
+data/raw/
+*.csv.gz
+*.tmp
+__pycache__/
+.DS_Store
+results/latest/
+docs/.pdf-tools/

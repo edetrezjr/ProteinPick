@@ -1,0 +1,38 @@
+{
+  "retrieved_on": "2026-12-01",
+  "retrieval_timezone": "America/New_York",
+  "resolved_url": "https://openfoodfacts-ds.s3.eu-west-3.amazonaws.com/en.openfoodfacts.org.products.csv.gz",
+  "source_last_modified": "Tue, 01 Dec 2026 10:04:25 GMT",
+  "source_etag": "\"a9593d7ba1a7c807ae5d4658c18e7e05-296\"",
+  "stats": {
+    "source_rows_inspected": 119334,
+    "missing_id_or_name": 678,
+    "missing_nutrition": 3883,
+    "invalid_number": 0,
+    "nonfinite_number": 0,
+    "negative_protein_or_nonpositive_calories": 4475,
+    "implausible_nutrition": 10298,
+    "malformed_columns": 0,
+    "duplicate_valid_code": 0,
+    "accepted_count": 100000,
+    "rejected_count": 19334,
+    "kj_fallback_count": 0
+  },
+  "source_url": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
+  "fields": [
+    "code",
+    "product_name",
+    "brands",
+    "proteins_100g",
+    "energy-kcal_100g"
+  ],
+  "selection": "First 100000 valid distinct product codes in export order; not a random sample",
+  "encoding": "UTF-8",
+  "source_delimiter": "tab; CSV quoting",
+  "prepared_format": "escaped-tsv-v1",
+  "reference_basis": "Both nutrition values per 100 g OR 100 ml as recorded by OFF; individual basis unspecified",
+  "cleaning": "Strip outer whitespace; require ID/name/nutrition; finite decimal numbers; 0<=protein<=100; 0<kcal<=1000; kcal>=3.5*protein; keep zero protein; first valid occurrence per code; missing brand becomes Unknown brand; no kJ fallback",
+  "sha256": "d92f9ab44d6984d7dfbd670804dfb8949b8f8608710ce50acf194b28e2d3c31a",
+  "prepared_bytes": 7325451,
+  "prepared_at_utc": "2026-12-02T01:06:30.219053+00:00"
+}

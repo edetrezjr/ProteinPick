@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "accepted_count": 100000,
+  "distinct_codes": 100000,
+  "zero_protein_count": 23141,
+  "leading_zero_code_count": 99999,
+  "sha256": "d92f9ab44d6984d7dfbd670804dfb8949b8f8608710ce50acf194b28e2d3c31a"
+}

@@ -1,0 +1,20 @@
+{
+  "measured_at_utc": "2026-12-02T01:11:48.725866+00:00",
+  "os": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "build_flags": "-std=c++17 -O2 -Wall -Wextra -Wpedantic -Wconversion -Wshadow",
+  "dataset_sha256": "d92f9ab44d6984d7dfbd670804dfb8949b8f8608710ce50acf194b28e2d3c31a",
+  "executable_sha256": "f9d0fde771c031c3a0d112a2fdbe2009205e930af231b5f13cc0df08a1f29196",
+  "seeds": "3530 + record_count + zero_based_trial",
+  "shuffle": "std::shuffle with std::mt19937; permutation may differ across standard libraries",
+  "method": "5 measured paired trials per size; globally alternate first algorithm; no warm-up; steady_clock; intrinsic merge allocation included",
+  "hardware": [
+    "Model Name: MacBook Pro",
+    "Model Identifier: MacBookPro18,4",
+    "Chip: Apple M1 Max",
+    "Total Number of Cores: 10 (8 Performance and 2 Efficiency)",
+    "Memory: 32 GB"
+  ],
+  "complete": true
+}
